@@ -1,1 +1,1 @@
-Link to youtube tutorial: ```https://youtu.be/CzJtfRkq-KU?si=bIHuwn8LbAnBgisT```
+[Link](https://youtu.be/CzJtfRkq-KU?si=bIHuwn8LbAnBgisT) to youtube tutorial
